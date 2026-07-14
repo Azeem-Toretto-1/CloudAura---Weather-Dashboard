@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4f7cff" />
+    <title>CloudAura | Weather Dashboard</title>
+    <link rel="icon" href="./assets/weather-icon.png" type="image/png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="introLoader">
+      <div class="loader-card">
+        <div class="loader-particles">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="loader-cloud cloud-1"></div>
+        <div class="loader-cloud cloud-2"></div>
+        <div class="loader-cloud cloud-3"></div>
+
+        <img
+          src="./assets/weather-icon.png"
+          alt="CloudAura Logo"
+          class="loader-logo"
+        />
+
+        <h1>CloudAura</h1>
+
+        <p id="loadingText">Preparing your weather experience...</p>
+
+        <div class="loader-progress">
+          <div class="loader-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="weatherEffects"></div>
+    <div id="sun"></div>
+    <div class="app">
+      <main class="main-content" id="weatherContent">
+        <header class="top-header">
+          <div class="logo">
+            <img
+              class="app-logo"
+              src="./assets/weather-icon.png"
+              alt="CloudAura Logo"
+            />
+            <h2>CloudAura</h2>
+          </div>
+
+          <div class="unit-toggle" id="unitToggle">
+            <button class="unit-btn active" data-unit="metric">°C</button>
+
+            <button class="unit-btn" data-unit="imperial">°F</button>
+          </div>
+        </header>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search City..."
+            autocomplete="off"
+          />
+
+          <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+
+        <div id="weatherWrapper">
+          <div class="weather-info">
+            <div class="current-weather">
+              <img id="weatherIcon" />
+              <h2 id="temperature"></h2>
+              <h1 id="city"></h1>
+              <p id="currentDate"></p>
+              <p id="description"></p>
+            </div>
+
+            <div class="weather-meta">
+              <div>
+                <b>Humidity:</b>
+                <span id="humidity"></span>
+              </div>
+
+              <div>
+                <b>Wind:</b>
+                <span id="wind"></span>
+              </div>
+
+              <div>
+                <b>Feels Like:</b>
+                <span id="feelsLike"></span>
+              </div>
+
+              <div>
+                <b>Pressure:</b>
+                <span id="pressure"></span>
+              </div>
+            </div>
+          </div>
+
+          <section class="highlights-section">
+            <h2 class="section-title">Today's Highlights</h2>
+
+            <div class="Highlights-grid">
+              <div class="Highlight-card">
+                <p>Visibility</p>
+                <p id="visibility"></p>
+              </div>
+
+              <div class="Highlight-card">
+                <p>Cloudness</p>
+                <p id="cloudness"></p>
+              </div>
+
+              <div class="Highlight-card">
+                <p>Sunrise</p>
+                <p id="sunrise"></p>
+              </div>
+
+              <div class="Highlight-card">
+                <p>Sunset</p>
+                <p id="sunset"></p>
+              </div>
+            </div>
+          </section>
+
+          <section class="forecast-section">
+            <h2 class="section-title">5 Day's Forecast</h2>
+
+            <div id="forecastGrid"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <div id="error">
+      <div class="error-icon">
+        <i class="fa-solid fa-circle-exclamation"></i>
+      </div>
+
+      <div class="error-content">
+        <h4>Error</h4>
+        <p id="errorMessage"></p>
+      </div>
+
+      <div class="error-progress"></div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
