@@ -24,6 +24,8 @@ A modern and responsive weather dashboard built with **HTML, CSS, and Vanilla Ja
 
 ---
 
+✨ Live Demo: https://cloudaura.netlify.app/
+
 ## ✨ Features
 
 - 🔍 Search weather by city name
